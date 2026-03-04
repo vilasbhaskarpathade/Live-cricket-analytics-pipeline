@@ -1,5 +1,6 @@
-requests
 pandas
-snowflake-connector-python
+requests
 scikit-learn
 joblib
+snowflake-connector-python
+numpy
